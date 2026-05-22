@@ -1,0 +1,40 @@
+Assignment 4: String Processing
+Name: Malak Satour
+ID: 900241965
+
+This project implements two string matching algorithms: Boyer-Moore and Rabin-Karp.
+The program can load text from an external file, accept manual text input, search for one pattern, search for multiple patterns in one run, highlight matched patterns, detect overlapping matches, and compare both algorithms.
+
+Boyer-Moore:
+The Boyer-Moore implementation compares the pattern from right to left. It uses the bad character rule to skip positions that cannot produce a match. When a full match is found, the shift moves by one position so overlapping matches are still detected.
+
+Rabin-Karp:
+The Rabin-Karp implementation uses a rolling hash. It compares the hash of the pattern with the hash of each text window. If the hashes match, the program verifies the characters directly to avoid accepting a false match.
+
+Complexity:
+Boyer-Moore has very good practical performance because it often skips many characters. Its best case is about O(n/m), while the worst case can be O(nm).
+Rabin-Karp has average time complexity O(n + m), where n is the text length and m is the pattern length. Its worst case can be O(nm) when many hash collisions happen.
+Both implementations use constant extra space apart from the output list of matched indexes.
+
+Required features completed:
+Interactive menu
+Single pattern search
+Multiple pattern search
+Pattern highlighting
+Overlapping match support
+File processing
+Statistics output
+Algorithm comparison
+
+Statistics printed after each search:
+Algorithm used
+Number of comparisons
+Number of matches
+Execution time in milliseconds
+
+Test cases covered:
+AAAAAAAAA with AAA gives multiple overlapping matches
+DATA STRUCTURE STRUCTURE with STRUCTURE gives matches
+HELLO WORLD with TEST gives no match
+MISSISSIPPI with ISSI gives multiple matches
+ALGORITHM with RITH gives a match at index 4 because RITH appears inside ALGORITHM

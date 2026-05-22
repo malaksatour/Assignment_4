@@ -1,0 +1,67 @@
+This file contains sample runs after compiling with:
+g++ -std=c++17 main.cpp -o assignment4
+
+Run 1:
+Input text:
+AAAAAAAAA
+Pattern:
+AAA
+
+Expected important output:
+Match at index: 0
+Match at index: 1
+Match at index: 2
+Match at index: 3
+Match at index: 4
+Match at index: 5
+Match at index: 6
+Number of matches: 7
+
+Run 2:
+Input text:
+DATA STRUCTURE STRUCTURE
+Pattern:
+STRUCTURE
+
+Expected important output:
+Match at index: 5
+Match at index: 15
+Highlighted text:
+DATA [STRUCTURE] [STRUCTURE]
+Number of matches: 2
+
+Run 3:
+Input text:
+HELLO WORLD
+Pattern:
+TEST
+
+Expected important output:
+No match found.
+Number of matches: 0
+
+Run 4:
+Input text:
+MISSISSIPPI
+Pattern:
+ISSI
+
+Expected important output:
+Match at index: 1
+Match at index: 4
+Number of matches: 2
+
+Run 5:
+Input text:
+ALGORITHM
+Pattern:
+RITH
+
+Expected important output:
+Match at index: 4
+Highlighted text:
+ALGO[RITH]M
+Number of matches: 1
+
+Note:
+The assignment sheet says ALGORITHM with RITH should produce no match, but RITH is actually present starting at index 4. If a no-match test is needed for ALGORITHM, a pattern such as RITHX should be used instead.
